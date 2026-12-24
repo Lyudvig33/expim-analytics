@@ -1,0 +1,24 @@
+[
+  {
+    "rrd_id": 9001,
+    "srid": "WB-0002",
+    "doc_type_name": "Продажа",
+    "nm_id": 100500,
+    "sale_dt": "2026-12-06T11:00:00",
+    "quantity": 1,
+    "retail_price_withdisc_rub": 1500,
+    "ppvz_sales_commission": 150,
+    "delivery_rub": 70
+  },
+  {
+    "rrd_id": 9002,
+    "srid": "WB-0002",
+    "doc_type_name": "Возврат",
+    "nm_id": 100500,
+    "sale_dt": "2026-12-10T16:30:00",
+    "quantity": 1,
+    "retail_price_withdisc_rub": 1500,
+    "ppvz_sales_commission": 0,
+    "delivery_rub": 0
+  }
+]
